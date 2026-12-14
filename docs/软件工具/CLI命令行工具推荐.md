@@ -12,7 +12,7 @@
 
   但是不遵循 posix 标准，不能直接运行 bash 脚本，不建议设为默认 shell
 
-- [zsh](<>)：遵循 posix 标准的 shell，可扩展
+- [zsh](https://www.zsh.org/)：遵循 posix 标准的 shell，可扩展
 
   ```sh
   sudo pacman -S zsh
