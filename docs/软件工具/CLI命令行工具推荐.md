@@ -105,7 +105,7 @@ sudo pacman -S --needed neovim helix
 
 ```sh
 sudo pacman -S --needed fastfetch btop
-paru -S shorin-contrib-git
+paru -S shorin-contrib-git traur
 ```
 
 <details>
@@ -114,6 +114,7 @@ paru -S shorin-contrib-git
 - [fastfetch](https://github.com/fastfetch-cli/fastfetch)：快速获取系统重要信息
 - [btop](https://github.com/aristocratos/btop)：CPU 和内存等系统资源实时监控，更好用的 top 命令，类似定位的还有 `htop`
 - `shorin-contrib-git`：shorin 大佬提供的 Arch 工具集，提供了很多好用的小工具。网络不好也可以安装 `shorin-contrib-gitee-git`
+- `traur`：在安装 AUR 包时检测包的安全性
 
 </details>
 
