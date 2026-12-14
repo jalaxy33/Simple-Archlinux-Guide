@@ -100,7 +100,7 @@ Niri 默认状态相当简陋，可以安装 desktop shell 来获得开箱即用
 
 下面提供几种常用桌面shell的安装配置方法，我用的是 DMS。
 
-### Dux
+### Dux (DMS)
 
 [dux](https://duxlabs.dev/) (原名 dank material shell 或 dms) 是 niri 官方推荐的 desktop shell，基于 quickshell，设计美观，功能齐全，且资源占用很低，
 
