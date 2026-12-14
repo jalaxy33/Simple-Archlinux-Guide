@@ -22,7 +22,9 @@ cat /sys/firmware/efi/fw_platform_size
 ```
 
 - 如果输出 `64`，说明主板是 64 位 x64 UEFI 固件
+
 - 如果输出 `32`，说明是 32 位 UEFI，后续的引导程序只能用 systemd-boot 或 GRUB
+
 - 如果输出 `No such file or directory`，说明是 BIOS 固件或者是未经设置的虚拟机。
 
   > 如果是虚拟机，推荐在虚拟机设置里调整为 UEFI
@@ -516,6 +518,7 @@ systemctl enable NetworkManager
    TCPKeppAlive yes
    PasswordAuthentication yes
 
+   # 如果需要 root 登录（出于安全原因不推荐）
    # 取消注释，将值改为yes
    PermitRootLogin yes
    ```

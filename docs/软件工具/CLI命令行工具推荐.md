@@ -128,6 +128,7 @@ sudo pacman -S --needed rsync man-db less
 
 - [rsync](https://wiki.archlinuxcn.org/wiki/Rsync)：好用的增量文件传输工具，远程文件传输首选
   > 远程传输大文件首选 `rsync`，不要用 `scp`，会丢文件
+
 - [man-db](https://wiki.archlinuxcn.org/wiki/Man_手册)：`man` 手册命令，查看某个命令的用法
 
   ```sh

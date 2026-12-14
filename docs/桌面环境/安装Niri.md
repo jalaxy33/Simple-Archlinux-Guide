@@ -379,27 +379,41 @@ xdg-mime default imv-dir.desktop $(grep "^image/" /usr/share/mime/types)
 
 <details>
 
-<summary><strong>ly 配置</strong></summary><br>
+<summary><strong>ly 启动器</strong></summary><br>
 
 [Ly](https://codeberg.org/fairyglade/ly) 是一个轻量级的 TUI 登录管理器。
 
-安装：
+- 安装：
 
-```sh
-sudo pacman -S --needed ly
-```
+    ```sh
+    sudo pacman -S --needed ly
+    ```
 
-设置自启动（不要加 `--now` 参数否则会卡死）：
+- 设置自启动（不要加 `--now` 参数否则会卡死）：
 
-```sh
-sudo systemctl enable ly@tty1
-```
+    ```sh
+    sudo systemctl enable ly@tty1
+    ```
 
-> 可能需要同时禁用 getty，新安装的系统通常不需要：
->
-> ```sh
-> sudo systemctl disable getty@tty1
-> ```
+  > 可能需要同时禁用 getty，新安装的系统通常不需要：
+  >
+    > ```sh
+    > sudo systemctl disable getty@tty1
+    > ```
+
+- （可选）可以设置启动器背景。如设为黑客帝国的代码雨动画背景：
+
+    ```sh
+    sudo vim /etc/ly/config.ini
+    ```
+
+    ```ini
+    其他内容...
+
+    animation = matrix
+
+    其他内容...
+    ```
 
 </details>
 

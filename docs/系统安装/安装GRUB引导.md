@@ -95,9 +95,34 @@ grub-editenv - list
 
 应该会看到类似下面这样的输出
 
-```
+```text
 env_block=512+1
 ok=1
 ```
 
 > 注意，如果你使用 LVM、RAID 或 encryption 则不适用这个方法
+
+## 可选：GRUB 美化
+
+设置过程：
+
+1. 网上下载 GRUB 主题放到 `/boot/grub/themes`，或者 `/usr/share/grub/themes/`
+
+2. 编辑 GRUB 源文件
+
+    ```sh
+    sudo vim /etc/default/grub
+    ```
+
+    - 设置主题路径：`GRUB_THEME="/path/to/theme.txt"`
+    - 设置分辨率：`GRUB_GFXMODE=2560x1440,1920x1080,auto`
+
+3. 生成 GRUB 配置文件
+
+    ```sh
+    sudo grub-mkconfig -o /boot/grub/grub.cfg
+    ```
+
+我喜欢的主题：[CyberGRUB-2077](https://github.com/adnksharp/CyberGRUB-2077)
+
+这个 repo 有一些别人收集的主题：[Gorgeous-GRUB](https://github.com/Jacksaur/Gorgeous-GRUB)

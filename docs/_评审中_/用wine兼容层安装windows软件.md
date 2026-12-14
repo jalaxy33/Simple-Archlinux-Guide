@@ -18,7 +18,7 @@ Wine是一个在linux下运行Windows软件的兼容层。
 
 1. 安装 lutris：
 
-   ```
+   ```text
    sudo pacman -S --needed lutris
    ```
 

@@ -22,6 +22,7 @@
     <summary>软件包说明</summary>
 
    - `fcitx5-rime` 是输入法引擎
+
    - `rime-ice-git` 是雾凇拼音输入法方案，需要 archlinuxcn 源。
 
      其他方案：`fcitx5-mozc` 日语输入法，`rime-wubi` 五笔输入法。

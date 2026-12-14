@@ -46,7 +46,7 @@ sudo pacman -S tigervnc
 
    假设用户名为 `user1`，将其映射到 5091 端口：
 
-   ```
+   ```text
    :1 user1
    ```
 
@@ -58,7 +58,7 @@ sudo pacman -S tigervnc
 
    至少需要填写 `session` 字段参数，填入桌面启动命令，以 xfce 桌面为例，启动命令为 `startxfce4`：
 
-   ```
+   ```text
    session=startxfce4
    geometry=1920x1080
    localhost
@@ -91,7 +91,7 @@ sudo systemctl start vncserver@:1.service
 
   假设 vnc 服务在 10.1.10.2 地址的 5901 端口上运行，端口号也可以简写为 `:1`
 
-  ```
+  ```text
   vncserver 10.1.10.2:1
   ```
 
@@ -136,6 +136,6 @@ novnc --listen 6081 --vnc localhost:5901
 
 然后远程就可以用浏览器访问，假设服务器 ip 为 10.1.10.2：
 
-```
+```text
 http://10.1.10.2:6081/vnc.html
 ```

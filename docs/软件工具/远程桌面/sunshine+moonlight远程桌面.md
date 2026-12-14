@@ -7,7 +7,7 @@
 
 </details>
 
-### 1. 创建虚拟显示器
+## 1. 创建虚拟显示器
 
 正常情况下，使用远程桌面必须连接显示器，但是可以通过一些方法进行伪装。
 
@@ -18,18 +18,24 @@
 在Wayland环境下，类似于使用XrandR工具等大多数创建虚拟显示器的方法均已经失效，本文使用了[内核级显示模式（KMS）](https://wiki.archlinuxcn.org/wiki/内核级显示模式设置)来创建虚拟显示器器。
 
 1. 查看当前系统记录的显示器设备接口的连接情况，在`bash`或`zsh`使用命令
+
    ```sh
    for p in /sys/class/drm/*/status; do con=${p%/status}; echo -n "${con#*/card?-}: "; cat $p; done
    ```
+
    选取一个标记为`disconnected`的空闲接口（如`HDMI-A-1`）
+
 2. 编辑GRUB配置文件，在 `GRUB_CMDLINE_LINUX_DEFAULT` 之后的引号中填入接口参数：
+
    ```sh
    sudo vim /etc/default/grub
    ```
+
    ```sh
    # 注意将 HDMI-A-1 改成自己的接口
    GRUB_CMDLINE_LINUX_DEFAULT="...  video=HDMI-A-1:e "
    ```
+
 3. 保存退出，更新 GRUB 配置：
 
 ```sh
@@ -79,13 +85,16 @@ sudo grub-mkconfig -o /efi/grub/grub.cfg   # 我的 grub 在/efi下，一般的�
    ```
 
 5. 然后修改GRUB配置文件
+
    ```sh
    sudo vim /etc/default/grub
    ```
+
    ```sh
    # 注意将 HDMI-A-1 改成自己的接口，my-edid.bin 修改成自己的文件名
    GRUB_CMDLINE_LINUX_DEFAULT="...  drm.edid_firmware=HDMI-A-1:edid/my-edid.bin "
    ```
+
 6. 保存退出，更新 GRUB 配置：
 
    ```sh
@@ -122,6 +131,7 @@ sudo grub-mkconfig -o /efi/grub/grub.cfg   # 我的 grub 在/efi下，一般的�
   3. 保存并应用 sunshine 配置更改
 
   4. 查看本机 ip 地址
+
      ```sh
      ip addr show
      #或者
@@ -146,7 +156,7 @@ flatpak install com.moonlight_stream.Moonlight
 
 ### moonlight快捷键
 
-```
+```text
 Ctrl + Alt + Shift + Q: 退出串流，但游戏进程在服务器端仍然运行。
 Ctrl + Alt + Shift + X: 切换全屏模式和窗口模式。
 Ctrl + Alt + Shift + S: 开启或关闭性能统计信息叠加显示 (如 FPS, 延迟等)。

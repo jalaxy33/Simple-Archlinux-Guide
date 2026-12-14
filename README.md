@@ -10,13 +10,13 @@
 
 👉 看这里：[ArchLinux指南](./docs/ArchLinux指南.md)
 
-> 状态：重新修订中
-
 ## 文档目录
 
 - 系统安装教程：[手动安装 ArchLinux](./docs/系统安装/手动安装ArchLinux.md)
   - 分区格式化与挂载：[btrfs分区](./docs/系统安装/btrfs分区格式化与挂载.md)，[ext4分区](./docs/系统安装/ext4分区格式化与挂载.md)
   - 引导程序：[GRUB引导](./docs/系统安装/安装GRUB引导.md)，[systemd-boot引导](./docs/系统安装/安装systemd-boot引导.md)
+  - 快照备份：[btrfs快照](./docs/系统安装/btrfs快照.md)
+  - [显卡驱动](./docs/系统安装/显卡驱动.md)
 
 - 配置桌面环境：
   - [安装 Niri 桌面](./docs/桌面环境/安装Niri.md)
