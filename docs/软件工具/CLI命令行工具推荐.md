@@ -14,15 +14,23 @@
 
 - [zsh](https://www.zsh.org/)：遵循 posix 标准的 shell，可扩展
 
-  ```sh
-  sudo pacman -S zsh
-  ```
+  - 安装：
 
-  推荐再安装一个 [zimfw](https://zimfw.sh/) 框架，提供众多拓展功能模块：
+    ```sh
+    sudo pacman -S zsh
+    ```
 
-  ```sh
-  paru -S zimfw
-  ```
+    推荐再安装一个 [zimfw](https://zimfw.sh/) 框架，提供众多拓展功能模块：
+
+    ```sh
+    paru -S zimfw
+    ```
+
+  - （可选）设置 zsh 为默认 shell
+
+    ```sh
+    chsh -s /usr/bin/zsh
+    ```
 
 ## 终端体验优化
 
