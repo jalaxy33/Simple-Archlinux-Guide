@@ -1,14 +1,6 @@
-# Archlinux常用命令
+# pacman 常用命令
 
-## 可选：安装pamac
-
-pamac 提供了 pacman 的图形化界面：
-
-```sh
-sudo pacman -S --needed pamac-aur
-```
-
-## pacman常用命令
+## 常用命令
 
 更详细的命令可以看 [archwiki](https://wiki.archlinuxcn.org/wiki/Pacman)。
 
