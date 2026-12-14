@@ -143,3 +143,23 @@
   [Settings]
   gtk-im-module=fcitx
   ```
+
+## 输入法相关问题
+
+### 解决右shift无法切回中文
+
+将右 Shift 交给 Fcitx5，这样使用其他语言输入时也能临时切换到英文，例如日文输入。
+
+解决方法：编辑 `~/.config/fcitx5/config`，在 `[Hotkey/AltTriggerKeys]` 中添加右 Shift：
+
+```sh
+vim ~/.config/fcitx5/config
+```
+
+```text
+[Hotkey/AltTriggerKeys]
+0=Shift_L
+1=Shift_R
+```
+
+然后重启输入法。
