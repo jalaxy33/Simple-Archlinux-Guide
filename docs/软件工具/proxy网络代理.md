@@ -44,7 +44,7 @@ curl -I www.google.com
 
 追求配置简单的用带 GUI 或 webui 的，追求底层控制的直接用相应的裸核配置，后者有更高的性能上限。
 
-### mihomo 系（clash 系）
+### mihomo/clash 系
 
 - [clash-verge](./代理软件/clash-verge代理.md)：基于 tauri 的 GUI 软件，设置项丰富，新手推荐。
 - [flclash](./代理软件/flclash代理.md)：基于 electron 的 GUI 软件，界面美观，新手推荐。
