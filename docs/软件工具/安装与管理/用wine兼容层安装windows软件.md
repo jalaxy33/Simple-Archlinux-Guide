@@ -1,14 +1,10 @@
 # 用wine兼容层安装windows软件
 
-## 什么是Wine兼容层
-
-Wine是一个在linux下运行Windows软件的兼容层。
-
-具体可以看👉 [这里的介绍](https://github.com/SHORiN-KiWATA/Shorin-ArchLinux-Guide/wiki/玩游戏#wine兼容层运行)
+[Wine](https://www.winehq.org/) 是一个在linux下运行Windows软件的兼容层。
 
 ## 前置准备
 
-先安装显卡驱动，👉 [教程在这](https://github.com/SHORiN-KiWATA/Shorin-ArchLinux-Guide/wiki/显卡驱动和硬件编解码)
+先[安装显卡驱动](../系统安装/显卡驱动.md)
 
 ## 1. 安装兼容层
 
