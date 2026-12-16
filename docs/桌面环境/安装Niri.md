@@ -264,7 +264,6 @@ DMS 的设置界面在右上角，点击齿轮图标⚙️打开设置菜单。�
   推荐插件：
 
   - `Emoji & Unicode Launcher`：在启动器里输入 `:e` 即可搜索emoji表情和unicode字符，选中后会复制到剪贴板，非常方便。
-  - `Quick Capture`：方便的截图录屏部件，调用 dms 的截图功能，启用后在状态栏右侧区域添加一个「Quick Capture」部件
   - `Calculator`：为启动器添加计算器功能
 
 </details>
