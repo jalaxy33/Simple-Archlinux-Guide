@@ -15,12 +15,6 @@ flclash 是基于 mihomo 内核和 electron 的 GUI 软件，操作简单，界�
    sudo pacman -S flclash
    ```
 
-   archlinuxcn源的版本较旧，也可以从 AUR 安装较新版本：
-
-   ```sh
-   paru -S flclash-bin
-   ```
-
 2. 为了能运行 tun 透明代理，需要授予 flclash 网络管理权限：
 
    ```sh
