@@ -69,7 +69,7 @@ sudo pacman -S --needed tumbler ffmpegthumbnailer poppler-glib webp-pixbuf-loade
 ### 安装必备工具
 
 ```sh
-sudo pacman -S --needed fish kitty fuzzel mpv imv satty wl-clipboard gnome-font-viewer
+sudo pacman -S --needed fish kitty fuzzel mpv imv mark-shot wl-clipboard gnome-font-viewer
 paru -S ttf-jetbrains-maple-mono-nf-xx-xx
 ```
 
@@ -80,8 +80,8 @@ paru -S ttf-jetbrains-maple-mono-nf-xx-xx
 - `fuzzel` 是 niri 默认的程序启动器
 - `mpv` 视频播放器
 - `imv` 图片查看器
-- `satty` 截图编辑
-- `wl-clipboard` 提供更丰富的剪贴板功能，配合实现截图编辑
+- `mark-shot` 开箱即用、功能全面的截图工具
+- `wl-clipboard` 提供更丰富的剪贴板功能
 - `gnome-font-viewer` 字体管理
 - `ttf-jetbrains-maple-mono-nf-xx-xx` 等宽字体，用于 kitty 的字体配置
 
