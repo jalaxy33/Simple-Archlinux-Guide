@@ -1,0 +1,44 @@
+# Copy to /etc/easytier/config.toml (chown root:easytier, chmod 640).
+# Omit instance_id so EasyTier generates a valid UUID; an empty string fails TOML parsing.
+
+hostname = "<hostname>"
+ipv4 = "10.144.144.1/24"
+dhcp = false
+
+listeners = [
+  "tcp://0.0.0.0:11010",
+  "udp://0.0.0.0:11010",
+]
+
+rpc_portal = "127.0.0.1:15888"
+
+[network_identity]
+network_name = "<network_name>"
+network_secret = "<network_secret>"
+
+# Use literal CN IPs or .cn domains so proxy tools (e.g. mihomo/clash) route relay
+# traffic directly; include wss:// on 443 as a fallback for strict firewalls.
+[[peer]]
+uri = "tcp://47.102.253.17:33355"
+
+[[peer]]
+uri = "tcp://183.230.36.171:11010"
+
+[[peer]]
+uri = "wss://et.chinokou.cn"
+
+[flags]
+default_protocol = "tcp"
+dev_name = "easytier0"
+enable_encryption = true
+enable_ipv6 = true
+mtu = 1380
+latency_first = false
+enable_exit_node = false
+no_tun = false
+use_smoltcp = false
+# Empty string disables relaying traffic for unrelated networks on shared public servers.
+foreign_network_whitelist = ""
+disable_p2p = false
+relay_all_peer_rpc = false
+disable_udp_hole_punching = false
