@@ -113,20 +113,16 @@ sudo pacman -S --needed dux-shell
 安装可选依赖：
 
 ```sh
-sudo pacman -S --needed cava dgop matugen qt6-multimedia cups-pk-helper kimageformats
-paru -S dankcalendar-bin dsearch-bin
+sudo pacman -S --needed cava matugen qt6-multimedia cups-pk-helper kimageformats
 ```
 
 <details><summary>软件包说明</summary><br>
 
 - `cava` 音频可视化控件
-- `dgop` 系统资源监控
 - `matugen` 自动配色
 - `qt6-multimedia` 系统声音支持
 - `cups-pk-helper` 打印机服务
 - `kimageformats` 图像格式拓展
-- `dankcalendar-bin` 日历
-- `dsearch-bin` 文件搜索服务
 
 </details>
 
