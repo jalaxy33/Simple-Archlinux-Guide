@@ -96,6 +96,49 @@ Host arch
 
 之后直接执行 `ssh arch`；`ServerAliveInterval` 可减少空闲断线。
 
+### 默认参数与通配符（`Host *`）
+
+把通用选项集中到 `Host *`，按模式匹配多台主机：
+
+```text
+Host arch-*
+    User <user>
+    Port <端口>
+
+Host *.internal
+    ProxyJump jump
+
+Host *
+    ServerAliveInterval 30
+    ServerAliveCountMax 3
+```
+
+- `Host` 支持通配符（`*`、`?`）和多个模式。
+- 同一选项以最先匹配到的值为准，因此 `Host *` 通常放在文件末尾作为默认值。
+
+### 连接复用（`ControlMaster`）
+
+复用已有连接，后续 `ssh`、`rsync`、`git` 免去重复认证：
+
+```text
+Host arch
+    ControlMaster auto
+    ControlPath ~/.ssh/control-%r@%h:%p
+    ControlPersist 10m
+```
+
+`ControlPersist 10m` 表示无客户端使用后连接再保持 10 分钟；关闭全部连接可执行 `ssh -O exit arch`。
+
+### 拆分与管理配置（`Include`）
+
+配置变大时可按用途拆分文件，在 `~/.ssh/config` 顶部引入：
+
+```text
+Include ~/.ssh/config.d/*
+```
+
+需要确保目录存在：`mkdir -p ~/.ssh/config.d`；`Include` 支持通配符，按文件名顺序加载。
+
 ### 固定端口转发
 
 在 `~/.ssh/config` 中配置：
@@ -135,7 +178,29 @@ ssh -J <user>@<跳板机> <user>@<目标机>
 
 多级跳转可写成 `-J user@host1,user@host2`。
 
+写入 `~/.ssh/config` 后可直接 `ssh target`：
+
+```text
+Host jump
+    HostName <跳板机地址>
+    User <跳板机用户>
+    Port <跳板机端口>
+
+Host target
+    HostName <目标机地址>
+    User <目标机用户>
+    Port <目标机端口>
+    ProxyJump jump
+```
+
+- `HostName` 填写从跳板机可访问的地址（内网 IP 或域名），无需是本机可达地址。
+- 多级跳板写成 `ProxyJump jump1,jump2`，或逐级串联 `ProxyJump`。
+- 需要指定密钥时，分别在各自的 `Host` 中配置 `IdentityFile`（见“免密登录”）。
+- 临时绕过跳板直连：`ssh -o ProxyJump=none target`。
+
 ### 远程执行命令
+
+`arch` 为 `~/.ssh/config` 中定义的主机别名：
 
 ```sh
 ssh arch 'systemctl status sshd'
