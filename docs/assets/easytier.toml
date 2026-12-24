@@ -38,7 +38,7 @@ enable_exit_node = false
 no_tun = false
 use_smoltcp = false
 # Empty string disables relaying traffic for unrelated networks on shared public servers.
-foreign_network_whitelist = ""
+relay_network_whitelist = ""
 disable_p2p = false
 relay_all_peer_rpc = false
 disable_udp_hole_punching = false
