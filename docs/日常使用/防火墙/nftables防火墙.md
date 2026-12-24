@@ -8,7 +8,7 @@
 sudo pacman -S --needed nftables
 ```
 
-2. 编辑 `/etc/nftables.conf`，创建规则集，指定要开放的端口（如 2023, 2222 和 53317）：
+2. 编辑 `/etc/nftables.conf`，创建规则集，指定要开放的端口：
 
    ```sh
    sudo vim /etc/nftables.conf
