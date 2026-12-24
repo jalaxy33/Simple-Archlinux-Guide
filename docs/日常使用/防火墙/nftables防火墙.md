@@ -20,7 +20,7 @@ sudo pacman -S --needed nftables
 
    ssh 默认端口号是 22，容易被攻击，建议更改为其他端口号。
 
-   更改方式：编辑 `/etc/ssh/sshd_config`。找到 `Port` 行，取消注释，改为 `Port <端口号>`。
+   更改方式：编辑 `/etc/ssh/sshd_config`。找到 `Port` 行，取消注释，改为 `Port <端口号>`。SSH 服务配置见 [SSH 配置与使用](../ssh配置.md)。
 
     </details>
 

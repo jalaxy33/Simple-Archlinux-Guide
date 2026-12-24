@@ -499,7 +499,7 @@ systemctl enable NetworkManager
 
 ### 可选：配置SSH服务
 
-如果后续需要通过远程连接到本机，可以现在配置好 ssh 服务。
+如果后续需要通过远程连接到本机，可以现在配置好 ssh 服务，完整步骤见 [SSH 配置与使用](../日常使用/ssh配置.md)。
 
 1. 安装 `openssh`
 

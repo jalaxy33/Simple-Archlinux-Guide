@@ -97,7 +97,7 @@ sudo systemctl start vncserver@:1.service
 
   这种方式需要服务器防火墙开放对应的端口（如5901）
 
-- 方式二：通过 SSH 端口转发，这种方式更安全。
+- 方式二：通过 SSH 端口转发，这种方式更安全（SSH 服务配置见 [SSH 配置与使用](../ssh配置.md)）。
 
   ```sh
   ssh user1@10.1.10.2 -L 9901:localhost:5901
