@@ -819,6 +819,23 @@ sudo pacman -S noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-jetbrains-mono-ner
    systemctl --user enable --now pipewire pipewire-pulse wireplumber
    ```
 
+4. 可选：固定蓝牙耳机高音质（A2DP）
+
+   蓝牙耳机使用麦克风时系统会自动切到 HFP 通话模式，音质变差。若不用耳机麦克风，可关闭自动切换：
+
+   ```sh
+   mkdir -p ~/.config/wireplumber/wireplumber.conf.d
+   cat > ~/.config/wireplumber/wireplumber.conf.d/60-bt-a2dp.conf <<'EOF'
+   wireplumber.settings = {
+     bluetooth.autoswitch-to-headset-profile = false
+     bluetooth.profile-preference = "quality"
+   }
+   EOF
+   systemctl --user restart wireplumber
+   ```
+
+   详见[蓝牙耳机音质变差](../日常使用/我遇到过的问题.md)。
+
 ### 性能模式切换
 
 `power-profiles-daemon` 是各个桌面环境通用的性能模式切换服务，有三个档位，performance 性能、balance 平衡、powersave 省电。
